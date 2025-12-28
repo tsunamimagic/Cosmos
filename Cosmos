@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family:Arial; text-align:center; margin-top:40px;">
+<h2>Aklına gelen kelimeyi yaz</h2>
+
+<input id="t" style="font-size:20px;" placeholder="Kelime">
+<br><br>
+
+<button onclick="go()" style="font-size:20px;">Gönder</button>
+
+<script>
+function go(){
+  var v = document.getElementById("t").value;
+  window.location.href = "cosmos://inject?text=" + encodeURIComponent(v);
+}
+</script>
+
+</body>
+</html>
